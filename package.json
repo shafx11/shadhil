@@ -1,0 +1,27 @@
+{
+  "name": "shadhil-portfolio",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "clsx": "latest",
+    "framer-motion": "latest",
+    "lucide-react": "latest",
+    "next": "latest",
+    "react": "^18",
+    "react-dom": "^18",
+    "tailwind-merge": "latest"
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.5.0",
+    "eslint": "^9.0.0",
+    "eslint-config-next": "latest",
+    "postcss": "^8",
+    "tailwindcss": "^3.4.1"
+  }
+}
